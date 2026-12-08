@@ -8,19 +8,17 @@ technologies:
   - Engineering Analysis
 featured: true
 image: /assets/images/thermodynamics-2210.svg
-imagealt: Thermodynamics diagram showing a heat engine cycle and an energy balance
+imagealt: Solid sky-blue background
 ---
 
-Thermodynamics 2210 is a project page for my MAE coursework at Cornell. I use it to document thermodynamic analysis, engineering calculations, and selected problem-solving work from the course.
+Thermodynamics 2210 is the basic thermodynamics class at Cornell. This is my final protfolio project comparing R-134A and R-1234yf refrigerants.
 
-## Focus
+## Project Images
 
-- Properties of pure substances
-- Conservation of energy
-- Heat and work interactions
-- Power and refrigeration cycles
-- Entropy and the second law
+![Thermo-1: Operating conditions and initial thermodynamic-state calculations]({{ "/assets/images/Thermo-1.jpg" | relative_url }})
 
-## Approach
+![Thermo-2: Continued refrigeration-cycle calculations and system performance]({{ "/assets/images/Thermo-2.jpg" | relative_url }})
 
-My work emphasizes clear assumptions, organized calculations, and engineering judgment. When applicable, I support hand calculations with computational tools and visualize results to check that they are physically meaningful.
+![Thermo-3: Evaluation of the refrigerant performance comparison]({{ "/assets/images/Thermo-3.jpg" | relative_url }})
+
+![Thermo-4: Thermodynamic state and refrigerant comparison tables]({{ "/assets/images/Thermo-4.jpg" | relative_url }})
